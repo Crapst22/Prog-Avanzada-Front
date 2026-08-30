@@ -9,7 +9,7 @@ import { CatalogosProvider } from "./context/catalogos-context.tsx";
 
 
 createRoot(document.getElementById("root")!).render(
-  <GoogleOAuthProvider clientId="226796582545-c2ffdtm7uf0qrc22r87mbc0krnsrkb24.apps.googleusercontent.com">
+  <GoogleOAuthProvider clientId="688826958949-ns7chvq293e3lcmrqtjqklffveoseian.apps.googleusercontent.com">
     <StrictMode>
       <ConfiguracionSistemaProvider>
         <FiltrosProvider>
